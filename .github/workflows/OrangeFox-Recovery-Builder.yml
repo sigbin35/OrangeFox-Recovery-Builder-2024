@@ -27,7 +27,7 @@ on:
       DEVICE_NAME:
         description: 'Specify your Device Codename.'
         required: true
-        default: 'marble'
+        default: 'spring'
       BUILD_TARGET:
         description: 'Specify your Build Target'
         required: true
